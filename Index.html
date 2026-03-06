@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>🔐 Secure Code Viewer</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div id="login">
+    <h2>Enter Access Password</h2>
+    <input type="password" id="passwordInput" placeholder="Enter password" />
+    <button onclick="checkPassword()">Access</button>
+    <p id="loginMessage"></p>
+  </div>
+
+  <div id="viewer" class="hidden">
+    <h1>Source Code Viewer</h1>
+    <input type="text" id="fileUrl" placeholder="Enter file URL (e.g., https://...)" />
+    <button onclick="fetchCode()">Fetch Code</button>
+    <pre id="codeDisplay"><code></code></pre>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
